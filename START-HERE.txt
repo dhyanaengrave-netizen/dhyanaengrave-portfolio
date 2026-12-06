@@ -1,0 +1,30 @@
+DHYANA ENGRAVE - IMAGE SPEED + MOBILE UPDATE
+
+Kaise lagana hai:
+1. Apni current website folder ki ek backup copy rakh lein.
+2. Is ZIP ko Extract All karein.
+3. Extracted folder ke ANDAR ka saara content apni existing website
+   folder mein copy karein, jahan index.html aur style.css hain.
+4. Same-name files ke liye Replace select karein. Image folders ko merge
+   karein; existing website folder ya baaki files delete na karein.
+5. Website refresh karein (desktop par Ctrl+F5).
+
+Sirf index.html copy karne se image speed ka poora fayda nahi milega.
+style.css aur included image folders/files bhi copy karna zaroori hai.
+Yeh update package hai, poori website ka standalone backup nahi.
+Baaki pages, gallery assets aur 3D model files existing folder mein rahenge.
+
+Changes:
+- Homepage ki 42 unique images: 34.1 MB se 5.3 MB (lagbhag 84% kam).
+- Hero background: 4.9 MB se 330 KB; original image path same.
+- Below-page images load near the viewport; hero gets priority.
+- Mobile header, hero, cards, testimonials, footer and gallery sizing.
+- Existing desktop CSS retained; responsive overrides apply at 1100px
+  and below. Original homepage text and hero line breaks retained.
+
+Verification:
+- Homepage checked at 320, 375, 390, 768, 850, 1024 and 1440px.
+- Existing 11 pages checked for horizontal overflow at 320, 390, 768
+  and 1024px using the supplied old ZIP.
+- Homepage images load; lightbox next and Escape controls pass.
+- Actual loading time depends on hosting and network speed.

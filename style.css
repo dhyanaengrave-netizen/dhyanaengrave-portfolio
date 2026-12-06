@@ -129,7 +129,7 @@ body {
             rgba(246, 245, 239, 0.18) 65%,
             rgba(246, 245, 239, 0.05) 100%
         ),
-        url("https://dhyanaengrave.com/hero-bg.webp.webp");
+        url("./hero-bg.webp.webp");
 
     background-size: cover;
     background-position: center;
